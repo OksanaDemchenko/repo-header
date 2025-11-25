@@ -7,11 +7,12 @@ import raty from 'raty-js';
 
 
 
+
 // Код нище секція модального контенту
-import axios from 'axios';
+/*import axios from 'axios';
 import {
   closeModal,
-} from './js/details-modal';
+} from './js/details-modal';*/
 
 
 
@@ -35,13 +36,12 @@ import 'swiper/css/pagination';
 //     clickable: true,
 //   },
 // });
-import './js/faq-section';
+/*import './js/faq-section';
 import { loadAndRenderFurniture } from './js/furniture-list.js';
-import { loadAndRenderFurnitureCategories } from './js/furniture-categories.js';
+import { loadAndRenderFurnitureCategories } from './js/furniture-categories.js';*/
 
-// our-furniture section
+/*// our-furniture section
 loadAndRenderFurnitureCategories();
-loadAndRenderFurniture();
+loadAndRenderFurniture();*/
 
 // end of our-furniture section
-
